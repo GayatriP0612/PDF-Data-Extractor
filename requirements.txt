@@ -1,0 +1,9 @@
+fastapi[standard]
+python-multipart
+pdfplumber
+pytesseract
+Pillow
+openpyxl
+google-generativeai
+pydantic
+python-dotenv
